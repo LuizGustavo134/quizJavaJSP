@@ -1,0 +1,54 @@
+30-Nov-2026 19:47:43.833 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.124
+30-Nov-2026 19:47:43.838 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Nov 9 2026 20:35:38 UTC
+30-Nov-2026 19:47:43.839 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.124.0
+30-Nov-2026 19:47:43.839 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 10
+30-Nov-2026 19:47:43.839 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+30-Nov-2026 19:47:43.839 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+30-Nov-2026 19:47:43.840 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Apache NetBeans\jdk
+30-Nov-2026 19:47:43.840 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           26.0.2+10
+30-Nov-2026 19:47:43.840 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+30-Nov-2026 19:47:43.840 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\GitHub\quizJavaJSP\apache-tomcat-9.0.124\apache-tomcat-9.0.124
+30-Nov-2026 19:47:43.840 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\GitHub\quizJavaJSP\apache-tomcat-9.0.124\apache-tomcat-9.0.124
+30-Nov-2026 19:47:43.844 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+30-Nov-2026 19:47:43.844 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+30-Nov-2026 19:47:43.844 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+30-Nov-2026 19:47:43.844 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+30-Nov-2026 19:47:43.845 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+30-Nov-2026 19:47:43.845 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+30-Nov-2026 19:47:43.845 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+30-Nov-2026 19:47:43.845 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\GitHub\quizJavaJSP\apache-tomcat-9.0.124\apache-tomcat-9.0.124\conf\logging.properties
+30-Nov-2026 19:47:43.845 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+30-Nov-2026 19:47:43.845 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+30-Nov-2026 19:47:43.845 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+30-Nov-2026 19:47:43.845 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+30-Nov-2026 19:47:43.845 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+30-Nov-2026 19:47:43.845 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\GitHub\quizJavaJSP\apache-tomcat-9.0.124\apache-tomcat-9.0.124
+30-Nov-2026 19:47:43.870 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\GitHub\quizJavaJSP\apache-tomcat-9.0.124\apache-tomcat-9.0.124
+30-Nov-2026 19:47:43.870 INFORMAÇÕES [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\GitHub\quizJavaJSP\apache-tomcat-9.0.124\apache-tomcat-9.0.124\temp
+30-Nov-2026 19:47:43.877 INFORMAÇÕES [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Apache NetBeans\jdk\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\WSL\;C:\Users\Gustavo\AppData\Local\Microsoft\WindowsApps;C:\Users\Gustavo\AppData\Local\GitHubDesktop\bin;C:\Users\Gustavo\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Gustavo\AppData\Local\Programs\DockerDesktop\resources\bin;C:\Users\Gustavo\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Program Files\Apache NetBeans\bin\;.]
+30-Nov-2026 19:47:44.070 INFORMAÇÕES [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+30-Nov-2026 19:47:44.089 INFORMAÇÕES [main] org.apache.catalina.startup.Catalina.load Server initialization in [468] milliseconds
+30-Nov-2026 19:47:44.140 INFORMAÇÕES [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+30-Nov-2026 19:47:44.140 INFORMAÇÕES [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.124]
+30-Nov-2026 19:47:44.151 INFORMAÇÕES [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\GitHub\quizJavaJSP\apache-tomcat-9.0.124\apache-tomcat-9.0.124\conf\Catalina\localhost\ProjPesquisaWeb_Completo.xml]
+30-Nov-2026 19:47:44.164 ADVERTÊNCIA [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/ProjPesquisaWeb_Completo] in deployment descriptor [C:\GitHub\quizJavaJSP\apache-tomcat-9.0.124\apache-tomcat-9.0.124\conf\Catalina\localhost\ProjPesquisaWeb_Completo.xml] has been ignored
+30-Nov-2026 19:47:44.438 INFORMAÇÕES [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\GitHub\quizJavaJSP\apache-tomcat-9.0.124\apache-tomcat-9.0.124\conf\Catalina\localhost\ProjPesquisaWeb_Completo.xml] has finished in [283] ms
+30-Nov-2026 19:47:44.438 INFORMAÇÕES [main] org.apache.catalina.startup.HostConfig.deployDirectory Diretório de instalação da aplicação web [C:\GitHub\quizJavaJSP\apache-tomcat-9.0.124\apache-tomcat-9.0.124\webapps\docs]
+30-Nov-2026 19:47:44.473 INFORMAÇÕES [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\GitHub\quizJavaJSP\apache-tomcat-9.0.124\apache-tomcat-9.0.124\webapps\docs] has finished in [35] ms
+30-Nov-2026 19:47:44.473 INFORMAÇÕES [main] org.apache.catalina.startup.HostConfig.deployDirectory Diretório de instalação da aplicação web [C:\GitHub\quizJavaJSP\apache-tomcat-9.0.124\apache-tomcat-9.0.124\webapps\examples]
+30-Nov-2026 19:47:45.110 INFORMAÇÕES [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\GitHub\quizJavaJSP\apache-tomcat-9.0.124\apache-tomcat-9.0.124\webapps\examples] has finished in [637] ms
+30-Nov-2026 19:47:45.110 INFORMAÇÕES [main] org.apache.catalina.startup.HostConfig.deployDirectory Diretório de instalação da aplicação web [C:\GitHub\quizJavaJSP\apache-tomcat-9.0.124\apache-tomcat-9.0.124\webapps\host-manager]
+30-Nov-2026 19:47:45.145 INFORMAÇÕES [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\GitHub\quizJavaJSP\apache-tomcat-9.0.124\apache-tomcat-9.0.124\webapps\host-manager] has finished in [35] ms
+30-Nov-2026 19:47:45.145 INFORMAÇÕES [main] org.apache.catalina.startup.HostConfig.deployDirectory Diretório de instalação da aplicação web [C:\GitHub\quizJavaJSP\apache-tomcat-9.0.124\apache-tomcat-9.0.124\webapps\manager]
+30-Nov-2026 19:47:45.180 INFORMAÇÕES [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\GitHub\quizJavaJSP\apache-tomcat-9.0.124\apache-tomcat-9.0.124\webapps\manager] has finished in [35] ms
+30-Nov-2026 19:47:45.180 INFORMAÇÕES [main] org.apache.catalina.startup.HostConfig.deployDirectory Diretório de instalação da aplicação web [C:\GitHub\quizJavaJSP\apache-tomcat-9.0.124\apache-tomcat-9.0.124\webapps\ROOT]
+30-Nov-2026 19:47:45.202 INFORMAÇÕES [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\GitHub\quizJavaJSP\apache-tomcat-9.0.124\apache-tomcat-9.0.124\webapps\ROOT] has finished in [22] ms
+30-Nov-2026 19:47:45.205 INFORMAÇÕES [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+30-Nov-2026 19:47:45.228 INFORMAÇÕES [main] org.apache.catalina.startup.Catalina.start Server startup in [1137] milliseconds
+30-Nov-2026 19:47:45.362 INFORMAÇÕES [http-nio-8080-exec-7] org.apache.catalina.core.StandardContext.reload Reloading Context with name [/ProjPesquisaWeb_Completo] has started
+30-Nov-2026 19:47:45.400 INFORMAÇÕES [http-nio-8080-exec-7] org.apache.catalina.core.StandardContext.reload Reloading Context with name [/ProjPesquisaWeb_Completo] is completed
+30-Nov-2026 20:53:26.619 INFORMAÇÕES [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+30-Nov-2026 20:53:26.620 INFORMAÇÕES [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+30-Nov-2026 20:53:26.623 INFORMAÇÕES [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+30-Nov-2026 20:53:26.634 INFORMAÇÕES [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+30-Nov-2026 20:53:26.636 INFORMAÇÕES [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]

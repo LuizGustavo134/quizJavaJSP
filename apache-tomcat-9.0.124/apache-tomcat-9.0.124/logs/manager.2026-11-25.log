@@ -1,0 +1,10 @@
+25-Nov-2026 13:17:36.543 INFORMAÇÕES [http-nio-8080-exec-2] org.apache.catalina.core.ApplicationContext.log Manager: init: Associated with Deployer 'Catalina:type=Deployer,host=localhost'
+25-Nov-2026 13:17:36.543 INFORMAÇÕES [http-nio-8080-exec-2] org.apache.catalina.core.ApplicationContext.log Manager: init: Global resources are available
+25-Nov-2026 13:17:36.568 INFORMAÇÕES [http-nio-8080-exec-3] org.apache.catalina.core.ApplicationContext.log Manager: list: Listing contexts for virtual host 'localhost'
+25-Nov-2026 13:17:36.575 INFORMAÇÕES [http-nio-8080-exec-5] org.apache.catalina.core.ApplicationContext.log Manager: undeploy: Undeploying web application at '/ProjPesquisaWeb_Completo'
+25-Nov-2026 13:17:37.091 INFORMAÇÕES [http-nio-8080-exec-1] org.apache.catalina.core.ApplicationContext.log Manager: install: Installing context configuration at 'file:/C:/Users/Gustavo/AppData/Local/Temp/context8345396832061824651.xml'
+25-Nov-2026 13:17:37.321 INFORMAÇÕES [http-nio-8080-exec-4] org.apache.catalina.core.ApplicationContext.log Manager: start: Starting web application '/ProjPesquisaWeb_Completo'
+25-Nov-2026 13:51:53.363 INFORMAÇÕES [http-nio-8080-exec-20] org.apache.catalina.core.ApplicationContext.log Manager: list: Listing contexts for virtual host 'localhost'
+25-Nov-2026 13:52:07.620 INFORMAÇÕES [http-nio-8080-exec-13] org.apache.catalina.core.ApplicationContext.log Manager: list: Listing contexts for virtual host 'localhost'
+25-Nov-2026 13:52:07.938 INFORMAÇÕES [http-nio-8080-exec-15] org.apache.catalina.core.ApplicationContext.log Manager: list: Listing contexts for virtual host 'localhost'
+25-Nov-2026 13:52:30.176 INFORMAÇÕES [http-nio-8080-exec-11] org.apache.catalina.core.ApplicationContext.log Manager: list: Listing contexts for virtual host 'localhost'

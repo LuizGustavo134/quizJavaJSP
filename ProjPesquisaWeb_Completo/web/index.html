@@ -1,78 +1,63 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Pokémon Quiz</title>
-
-    <link rel="stylesheet" href="Style/index.css">
-    
+    <meta name="description" content="Um pequeno guia sobre o mundo Pokémon e seus personagens.">
+    <title>Pokémon - um mundo de aventuras</title>
+    <link rel="stylesheet" href="Style/form.css">
 </head>
-
 <body>
+    <header class="topo">
+        <h1>Pokémon: um mundo de aventuras</h1>
+    </header>
 
-    <main class="main-container">
-
-        <section class="quiz-card">
-
-            <header class="card-header">
-                <h1>O que você sabe de pokemon?</h1>
-                <span class="question-number">01</span>
-            </header>
-
-            <div class="question-body">
-                <h1>Qual é o Pokémon mais famoso da franquia?</h1>
+    <main>
+        <section class="apresentacao" id="sobre">
+            <div>
+                <h2>Bem-vindo, treinador!</h2>
+                <p>Pokémon é uma série de jogos, desenhos e filmes sobre criaturas que vivem ao lado das pessoas. Os treinadores viajam por diferentes regiões, conhecem novos Pokémon e participam de batalhas.</p>
+                <p>Cada Pokémon tem habilidades e tipos diferentes. Alguns são encontrados em florestas, outros vivem perto da água ou em lugares quentes.O quanto você sabe sobre eles? Experimente nosso quiz!</p>
+                <a class="botao" href="form.html">Quiz</a>
             </div>
-
-            <form action="#" method="post">
-                <fieldset class="options-container">
-
-                    <div class="option">
-                        <input type="radio" id="a" name="resposta" value="A">
-                        <label for="a">
-                            <span class="label">A</span>
-                            <span class="option-text">Charizard</span>
-                        </label>
-                    </div>
-
-                    <div class="option">
-                        <input type="radio" id="b" name="resposta" value="B">
-                        <label for="b">
-                            <span class="label">B</span>
-                            <span class="option-text">Pikachu</span>
-                        </label>
-                    </div>
-
-                    <div class="option">
-                        <input type="radio" id="c" name="resposta" value="C">
-                        <label for="c">
-                            <span class="label">C</span>
-                            <span class="option-text">Mewtwo</span>
-                        </label>
-                    </div>
-
-                    <div class="option">
-                        <input type="radio" id="d" name="resposta" value="D">
-                        <label for="d">
-                            <span class="label">D</span>
-                            <span class="option-text">Bulbasaur</span>
-                        </label>
-                    </div>
-
-                </fieldset>
-
-                <footer class="card-footer">
-                   <label>Seu nome:</label>
-                   <input type="text" name="name">
-                    <button type="submit">Responder</button>
-                </footer>
-            </form>
-
+            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"
+                 alt="Pikachu, um Pokémon do tipo elétrico">
         </section>
 
+        <section class="personagens" id="personagens">
+            <h2>Alguns Pokémon conhecidos</h2>
+            <div class="lista-pokemon">
+                <article>
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png"
+                         alt="Bulbasaur">
+                    <h3>Bulbasaur</h3>
+                    <p>É do tipo Planta e Veneno. A semente em suas costas cresce com ele.</p>
+                </article>
+                <article>
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png"
+                         alt="Eevee">
+                    <h3>Eevee</h3>
+                    <p>Pode evoluir para diferentes formas, como Vaporeon, Jolteon e Flareon.</p>
+                </article>
+                <article>
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png"
+                         alt="Charizard">
+                    <h3>Charizard</h3>
+                    <p>É um Pokémon dos tipos Fogo e Voador, conhecido por voar e soltar chamas.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="curiosidade">
+            <h2>Você sabia?</h2>
+            <p>A Pokédex original da região de Kanto tinha 151 Pokémon. Será que você consegue acertar todas as perguntas?</p>
+            <a href="form.html">vamos lá!</a>
+        </section>
     </main>
 
+    <footer>
+        <p>Site de estudo sobre Pokémon.</p>
+        <a href="feedback.html">Pesquisa de satisfação</a>
+    </footer>
 </body>
 </html>
