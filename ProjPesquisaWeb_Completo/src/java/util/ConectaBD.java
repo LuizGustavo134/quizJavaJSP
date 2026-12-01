@@ -1,21 +1,23 @@
-
 package util;
 
-import java.sql.*;
-
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.SQLException;
 
 public class ConectaBD {
-    
-     public static Connection conectar() throws ClassNotFoundException{
-        Connection conexao=null;
-        try{
-            Class.forName("com.mysql.jdbc.Driver");                 
-            conexao = DriverManager.getConnection("jdbc:mysql://localhost:3306/pesquisabd","root","");
-            return conexao;
-        }catch( SQLException ex){
-            System.out.println("error: " + ex);
-        }
-        return conexao;
+
+    public static Connection conectar()
+            throws ClassNotFoundException, SQLException {
+
+        // Carrega o driver JDBC do MySQL
+        Class.forName("com.mysql.cj.jdbc.Driver");
+
+        // Dados de conexão
+        String url = "jdbc:mysql://localhost:3306/quizJSP";
+        String usuario = "root";
+        String senha = "";
+
+        // Retorna a conexão estabelecida
+        return DriverManager.getConnection(url, usuario, senha);
     }
-    
 }

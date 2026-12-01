@@ -1,96 +1,147 @@
-
 <%-- 
     Document   : Cadastro
     Descrição  : Recebe e cadastra as respostas da pesquisa.
 --%>
 
 <%@page import="DAO.InserirDAO"%>
-<%@page import="model.PesquisaBean"%>
+<%@page import="model.Entrevistado"%>
 <%@page contentType="text/html" pageEncoding="UTF-8"%>
+
+
+<%
+    request.setCharacterEncoding("UTF-8");
+
+    boolean sucesso = false;
+    String mensagem = "";
+
+    try {
+
+        // 1. Recebendo o nome
+        String nome = request.getParameter("nome");
+
+        if (nome == null || nome.trim().isEmpty()) {
+            throw new IllegalArgumentException("Informe seu nome.");
+        }
+
+        // 2. Recebendo as oito respostas como texto
+        String[] respostas = new String[8];
+
+        for (int i = 0; i < respostas.length; i++) {
+
+            String valor = request.getParameter("r" + (i + 1));
+
+            if (valor == null || valor.trim().isEmpty()) {
+                throw new IllegalArgumentException(
+                    "Todas as perguntas precisam ser respondidas."
+                );
+            }
+
+            respostas[i] = valor;
+        }
+
+        // 3. Criando o objeto Entrevistado
+        Entrevistado ent = new Entrevistado();
+
+        ent.setNome(nome.trim());
+
+        ent.setR1(respostas[0]);
+        ent.setR2(respostas[1]);
+        ent.setR3(respostas[2]);
+        ent.setR4(respostas[3]);
+        ent.setR5(respostas[4]);
+        ent.setR6(respostas[5]);
+        ent.setR7(respostas[6]);
+        ent.setR8(respostas[7]);
+
+        // 4. Instanciando o DAO
+        InserirDAO pesquisa = new InserirDAO();
+
+        // 5. Inserindo no banco de dados
+        sucesso = pesquisa.Inserir(ent);
+
+        if (sucesso) {
+            mensagem = "Obrigado por compartilhar sua opinião.";
+        } else {
+            mensagem = "Não foi possível armazenar suas respostas.";
+        }
+
+    } catch (IllegalArgumentException e) {
+
+        mensagem = e.getMessage();
+
+    } catch (Exception e) {
+
+        application.log("Erro ao cadastrar a pesquisa.", e);
+
+        mensagem = "Ocorreu um problema durante o cadastro.";
+    }
+%>
+
 
 <!DOCTYPE html>
 <html lang="pt-BR">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Cadastro da Pesquisa</title>
-    </head>
 
-    <body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <%
-            request.setCharacterEncoding("UTF-8");
+    <title>Resultado da Pesquisa</title>
 
-            try {
+    <link rel="stylesheet" href="Style/feedback.css">
+</head>
 
-                // Buscando os dados do formulário
-                String nome = request.getParameter("nome");
-                String email = request.getParameter("email");
+<body class="feedback-page">
 
-                int r1 = Integer.parseInt(request.getParameter("r1"));
-                int r2 = Integer.parseInt(request.getParameter("r2"));
-                int r3 = Integer.parseInt(request.getParameter("r3"));
-                int r4 = Integer.parseInt(request.getParameter("r4"));
-                int r5 = Integer.parseInt(request.getParameter("r5"));
-                int r6 = Integer.parseInt(request.getParameter("r6"));
-                int r7 = Integer.parseInt(request.getParameter("r7"));
-                int r8 = Integer.parseInt(request.getParameter("r8"));
+    <main class="main-container">
 
-                // Criando a instância da classe modelo
-                PesquisaBean pesq = new PesquisaBean();
+        <section class="quiz-card">
 
-                // Encapsulando os dados
-                pesq.setNome(nome);
-                pesq.setEmail(email);
+            <header class="card-header">
+                <h1>Pesquisa de satisfação</h1>
+            </header>
 
-                pesq.setR1(r1);
-                pesq.setR2(r2);
-                pesq.setR3(r3);
-                pesq.setR4(r4);
-                pesq.setR5(r5);
-                pesq.setR6(r6);
-                pesq.setR7(r7);
-                pesq.setR8(r8);
+            <div style="padding: 25px 20px; text-align: center;">
 
-                // Instanciando o DAO
-                InserirDAO pesquisa = new InserirDAO();
-
-                // Inserindo os dados no banco
-                if (pesquisa.Inserir(pesq)) {
-        %>
+                <% if (sucesso) { %>
 
                     <h2>Pesquisa enviada com sucesso!</h2>
-                    <p>Obrigado por compartilhar sua opinião.</p>
 
-        <%
-                } else {
-        %>
+                    <p>
+                        <%= mensagem %>
+                    </p>
 
-                    <h2>Erro ao cadastrar a pesquisa!</h2>
-                    <p>Não foi possível armazenar suas respostas.</p>
+                <% } else { %>
 
-        <%
-                }
+                    <h2>Erro ao enviar a pesquisa!</h2>
 
-            } catch (NumberFormatException e) {
-        %>
+                    <p>
+                        <%= mensagem %>
+                    </p>
 
-                <h2>Dados inválidos!</h2>
-                <p>Verifique se todas as perguntas foram respondidas.</p>
+                <% } %>
 
-        <%
-            } catch (Exception e) {
-        %>
+            </div>
 
-                <h2>Erro ao processar a pesquisa!</h2>
-                <p>Ocorreu um problema durante o cadastro.</p>
+            <footer class="card-footer">
 
-        <%
-                e.printStackTrace();
-            }
-        %>
+                <a href="index.html">Voltar ao início</a>
 
-        <a href="index.html">Voltar à página inicial</a>
+                <% if (!sucesso) { %>
 
-    </body>
+                    <div class="card-actions">
+                        <button type="button"
+                                onclick="window.location.href='feedback.html'">
+                            Tentar novamente
+                        </button>
+                    </div>
+
+                <% } %>
+
+            </footer>
+
+        </section>
+
+    </main>
+
+</body>
 </html>

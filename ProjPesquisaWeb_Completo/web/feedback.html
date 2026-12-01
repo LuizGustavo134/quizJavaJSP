@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -6,265 +5,277 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Compartilhe sua opinião sobre o site Pokémon.">
     <title>Pesquisa de satisfação</title>
-    <link rel="stylesheet" href="Style/index.css">
+    <link rel="stylesheet" href="Style/feed.css">
 </head>
-<body class="quiz-page">
+
+<body class="feedback-page">
+
     <main class="main-container">
         <section class="quiz-card">
+
             <header class="card-header">
                 <h1>Pesquisa de satisfação</h1>
             </header>
 
-            <form action="Cadastro.jsp" method="post">
+            <p class="feedback-notice">
+                Obrigado por participar! Depois do envio, suas respostas não poderão ser
+                alteradas. Se precisar corrigir algo, somente seu nome poderá ser atualizado.
+            </p>
 
+            <form action="Cadastro.jsp" method="post" accept-charset="UTF-8">
+
+                <!-- Identificação do participante -->
                 <div class="participant-fields">
-                    <label for="nome">Nome
-                        <input type="text" id="nome" name="nome"
-                               autocomplete="name" maxlength="100" required>
-                    </label>
-
-                    <label for="email">Email
-                        <input type="email" id="email" name="email"
-                               autocomplete="email" maxlength="150" required>
+                    <label for="nome">
+                        Nome
+                        <input
+                            type="text"
+                            id="nome"
+                            name="nome"
+                            autocomplete="name"
+                            maxlength="100"
+                            required
+                        >
                     </label>
                 </div>
 
-                <div class="question-list">
+                <!-- Perguntas da pesquisa -->
+                
+<div class="question-list">
 
-                    <!-- Questão 1 -->
-                    <fieldset class="question-step">
-                        <legend>1. O que você achou do site?</legend>
+    <!-- Questão 1 -->
+    <fieldset class="question-step">
+        <legend>1. De modo geral, como você avalia sua experiência no site?</legend>
 
-                        <label class="option">
-                            <input type="radio" name="r1" value="1" required>
-                            <span class="label">1</span>
-                            <span class="option-text">Não gostei</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r1" value="Muito insatisfatória" required>
+            <span class="label">1</span>
+            <span class="option-text">Muito insatisfatória</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r1" value="2">
-                            <span class="label">2</span>
-                            <span class="option-text">Poderia melhorar</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r1" value="Abaixo do esperado">
+            <span class="label">2</span>
+            <span class="option-text">Abaixo do esperado</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r1" value="3">
-                            <span class="label">3</span>
-                            <span class="option-text">Gostei</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r1" value="Boa">
+            <span class="label">3</span>
+            <span class="option-text">Boa</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r1" value="4">
-                            <span class="label">4</span>
-                            <span class="option-text">Adorei!</span>
-                        </label>
-                    </fieldset>
+        <label class="option">
+            <input type="radio" name="r1" value="Excelente">
+            <span class="label">4</span>
+            <span class="option-text">Excelente</span>
+        </label>
+    </fieldset>
 
-                    <!-- Questão 2 -->
-                    <fieldset class="question-step">
-                        <legend>2. Qual conteúdo mais chamou sua atenção?</legend>
+    <!-- Questão 2 -->
+    <fieldset class="question-step">
+        <legend>2. Qual seção ou recurso despertou mais seu interesse?</legend>
 
-                        <label class="option">
-                            <input type="radio" name="r2" value="1" required>
-                            <span class="label">1</span>
-                            <span class="option-text">Curiosidades sobre Pokémon</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r2" value="Curiosidades sobre Pokémon" required>
+            <span class="label">1</span>
+            <span class="option-text">Curiosidades sobre Pokémon</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r2" value="2">
-                            <span class="label">2</span>
-                            <span class="option-text">Imagens e ilustrações</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r2" value="Galeria de imagens">
+            <span class="label">2</span>
+            <span class="option-text">Galeria de imagens</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r2" value="3">
-                            <span class="label">3</span>
-                            <span class="option-text">Quiz interativo</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r2" value="Quiz interativo">
+            <span class="label">3</span>
+            <span class="option-text">Quiz interativo</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r2" value="4">
-                            <span class="label">4</span>
-                            <span class="option-text">Informações sobre o universo Pokémon</span>
-                        </label>
-                    </fieldset>
+        <label class="option">
+            <input type="radio" name="r2" value="Informações do universo Pokémon">
+            <span class="label">4</span>
+            <span class="option-text">Informações do universo Pokémon</span>
+        </label>
+    </fieldset>
 
-                    <!-- Questão 3 -->
-                    <fieldset class="question-step">
-                        <legend>3. Você descobriu algo novo durante a visita?</legend>
+    <!-- Questão 3 -->
+    <fieldset class="question-step">
+        <legend>3. O conteúdo do site apresentou informações novas para você?</legend>
 
-                        <label class="option">
-                            <input type="radio" name="r3" value="1" required>
-                            <span class="label">1</span>
-                            <span class="option-text">Nada novo</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r3" value="Não trouxe novidades" required>
+            <span class="label">1</span>
+            <span class="option-text">Não trouxe novidades</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r3" value="2">
-                            <span class="label">2</span>
-                            <span class="option-text">Pouca coisa</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r3" value="Apresentou poucas novidades">
+            <span class="label">2</span>
+            <span class="option-text">Apresentou poucas novidades</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r3" value="3">
-                            <span class="label">3</span>
-                            <span class="option-text">Sim, algumas coisas</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r3" value="Aprendi algumas coisas novas">
+            <span class="label">3</span>
+            <span class="option-text">Aprendi algumas coisas novas</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r3" value="4">
-                            <span class="label">4</span>
-                            <span class="option-text">Sim, bastante!</span>
-                        </label>
-                    </fieldset>
+        <label class="option">
+            <input type="radio" name="r3" value="Aprendi bastante coisa nova">
+            <span class="label">4</span>
+            <span class="option-text">Aprendi bastante coisa nova</span>
+        </label>
+    </fieldset>
 
-                    <!-- Questão 4 -->
-                    <fieldset class="question-step">
-                        <legend>4. Como você avalia a facilidade de navegação?</legend>
+    <!-- Questão 4 -->
+    <fieldset class="question-step">
+        <legend>4. Como foi encontrar e acessar as informações do site?</legend>
 
-                        <label class="option">
-                            <input type="radio" name="r4" value="1" required>
-                            <span class="label">1</span>
-                            <span class="option-text">Muito difícil</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r4" value="Muito difícil" required>
+            <span class="label">1</span>
+            <span class="option-text">Muito difícil</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r4" value="2">
-                            <span class="label">2</span>
-                            <span class="option-text">Um pouco difícil</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r4" value="Um pouco difícil">
+            <span class="label">2</span>
+            <span class="option-text">Um pouco difícil</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r4" value="3">
-                            <span class="label">3</span>
-                            <span class="option-text">Fácil</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r4" value="Fácil">
+            <span class="label">3</span>
+            <span class="option-text">Fácil</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r4" value="4">
-                            <span class="label">4</span>
-                            <span class="option-text">Muito fácil</span>
-                        </label>
-                    </fieldset>
+        <label class="option">
+            <input type="radio" name="r4" value="Muito fácil">
+            <span class="label">4</span>
+            <span class="option-text">Muito fácil</span>
+        </label>
+    </fieldset>
 
-                    <!-- Questão 5 -->
-                    <fieldset class="question-step">
-                        <legend>5. O visual do site agradou você?</legend>
+    <!-- Questão 5 -->
+    <fieldset class="question-step">
+        <legend>5. Como você avalia a aparência e a organização visual do site?</legend>
 
-                        <label class="option">
-                            <input type="radio" name="r5" value="1" required>
-                            <span class="label">1</span>
-                            <span class="option-text">Não gostei</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r5" value="Muito ruim" required>
+            <span class="label">1</span>
+            <span class="option-text">Muito ruim</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r5" value="2">
-                            <span class="label">2</span>
-                            <span class="option-text">Poderia melhorar</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r5" value="Pode melhorar">
+            <span class="label">2</span>
+            <span class="option-text">Pode melhorar</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r5" value="3">
-                            <span class="label">3</span>
-                            <span class="option-text">Gostei</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r5" value="Boa">
+            <span class="label">3</span>
+            <span class="option-text">Boa</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r5" value="4">
-                            <span class="label">4</span>
-                            <span class="option-text">Gostei muito!</span>
-                        </label>
-                    </fieldset>
+        <label class="option">
+            <input type="radio" name="r5" value="Excelente">
+            <span class="label">4</span>
+            <span class="option-text">Excelente</span>
+        </label>
+    </fieldset>
 
-                    <!-- Questão 6 -->
-                    <fieldset class="question-step">
-                        <legend>6. O conteúdo apresentado foi interessante?</legend>
+    <!-- Questão 6 -->
+    <fieldset class="question-step">
+        <legend>6. O conteúdo apresentado foi claro e interessante durante sua visita?</legend>
 
-                        <label class="option">
-                            <input type="radio" name="r6" value="1" required>
-                            <span class="label">1</span>
-                            <span class="option-text">Nada interessante</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r6" value="Nada interessante" required>
+            <span class="label">1</span>
+            <span class="option-text">Nada interessante</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r6" value="2">
-                            <span class="label">2</span>
-                            <span class="option-text">Pouco interessante</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r6" value="Pouco interessante">
+            <span class="label">2</span>
+            <span class="option-text">Pouco interessante</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r6" value="3">
-                            <span class="label">3</span>
-                            <span class="option-text">Interessante</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r6" value="Interessante">
+            <span class="label">3</span>
+            <span class="option-text">Interessante</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r6" value="4">
-                            <span class="label">4</span>
-                            <span class="option-text">Muito interessante!</span>
-                        </label>
-                    </fieldset>
+        <label class="option">
+            <input type="radio" name="r6" value="Muito interessante">
+            <span class="label">4</span>
+            <span class="option-text">Muito interessante</span>
+        </label>
+    </fieldset>
 
-                    <!-- Questão 7 -->
-                    <fieldset class="question-step">
-                        <legend>7. Você recomendaria nosso site a outros fãs de Pokémon?</legend>
+    <!-- Questão 7 -->
+    <fieldset class="question-step">
+        <legend>7. Qual seria a possibilidade de você recomendar este site a outro fã de Pokémon?</legend>
 
-                        <label class="option">
-                            <input type="radio" name="r7" value="1" required>
-                            <span class="label">1</span>
-                            <span class="option-text">Com certeza não</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r7" value="Nenhuma chance" required>
+            <span class="label">1</span>
+            <span class="option-text">Nenhuma chance</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r7" value="2">
-                            <span class="label">2</span>
-                            <span class="option-text">Provavelmente não</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r7" value="Pouca chance">
+            <span class="label">2</span>
+            <span class="option-text">Pouca chance</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r7" value="3">
-                            <span class="label">3</span>
-                            <span class="option-text">Provavelmente sim</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r7" value="Boa chance">
+            <span class="label">3</span>
+            <span class="option-text">Boa chance</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r7" value="4">
-                            <span class="label">4</span>
-                            <span class="option-text">Com certeza!</span>
-                        </label>
-                    </fieldset>
+        <label class="option">
+            <input type="radio" name="r7" value="Muita chance">
+            <span class="label">4</span>
+            <span class="option-text">Muita chance</span>
+        </label>
+    </fieldset>
 
-                    <!-- Questão 8 -->
-                    <fieldset class="question-step">
-                        <legend>8. Você visitaria nosso site novamente?</legend>
+    <!-- Questão 8 -->
+    <fieldset class="question-step">
+        <legend>8. Você pretende retornar ao site para conhecer outros conteúdos?</legend>
 
-                        <label class="option">
-                            <input type="radio" name="r8" value="1" required>
-                            <span class="label">1</span>
-                            <span class="option-text">Não</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r8" value="Não pretendo voltar" required>
+            <span class="label">1</span>
+            <span class="option-text">Não pretendo voltar</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r8" value="2">
-                            <span class="label">2</span>
-                            <span class="option-text">Talvez não</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r8" value="Pouco provável">
+            <span class="label">2</span>
+            <span class="option-text">Pouco provável</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r8" value="3">
-                            <span class="label">3</span>
-                            <span class="option-text">Talvez sim</span>
-                        </label>
+        <label class="option">
+            <input type="radio" name="r8" value="Provavelmente">
+            <span class="label">3</span>
+            <span class="option-text">Provavelmente</span>
+        </label>
 
-                        <label class="option">
-                            <input type="radio" name="r8" value="4">
-                            <span class="label">4</span>
-                            <span class="option-text">Com certeza!</span>
-                        </label>
-                    </fieldset>
+        <label class="option">
+            <input type="radio" name="r8" value="Com certeza">
+            <span class="label">4</span>
+            <span class="option-text">Com certeza</span>
+        </label>
+    </fieldset>
 
-                </div>
-
+</div>
                 <footer class="card-footer">
                     <a href="index.html">Voltar ao início</a>
 
@@ -276,5 +287,6 @@
             </form>
         </section>
     </main>
+  
 </body>
 </html>

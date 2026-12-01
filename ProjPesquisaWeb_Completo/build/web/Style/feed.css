@@ -1,0 +1,364 @@
+
+/* =========================================
+   CONFIGURAÇÕES GERAIS
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+body{
+    background: linear-gradient(#33ffcc,#009900 );
+   
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body.feedback-page {
+    margin: 0;
+    min-height: 100vh;
+    background: #1769aa;
+    color: #252525;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+
+/* =========================================
+   CONTAINER PRINCIPAL
+========================================= */
+
+.main-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+    min-height: 100vh;
+    padding: 25px 12px;
+}
+
+.quiz-card {
+    width: 490px;
+    max-width: 100%;
+    margin: auto 0;
+    overflow: hidden;
+    border: 3px solid #252525;
+    border-radius: 4px;
+    background: white;
+    box-shadow: 6px 6px 0 rgb(0 0 0 / 20%);
+}
+
+
+/* =========================================
+   CABEÇALHO
+========================================= */
+
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 17px 20px;
+    background: #252525;
+    color: #ffcb05;
+}
+
+.card-header h1 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.feedback-notice {
+    margin: 0;
+    padding: 12px 20px;
+    border-bottom: 1px solid #d5e5f2;
+    background: #eef7ff;
+    color: #25445f;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   IDENTIFICAÇÃO DO PARTICIPANTE
+========================================= */
+
+.participant-fields {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 16px 20px 12px;
+}
+
+.participant-fields label {
+    display: grid;
+    gap: 6px;
+    color: #555;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.participant-fields input {
+    width: 100%;
+    height: 38px;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    background: white;
+    color: #252525;
+    font-size: 13px;
+}
+
+.participant-fields input:focus {
+    border-color: #1769aa;
+    outline: 2px solid rgb(23 105 170 / 15%);
+}
+
+
+/* =========================================
+   LISTA DE PERGUNTAS
+========================================= */
+
+.question-list {
+    background: white;
+}
+
+.question-step {
+    display: block;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: white;
+}
+
+.question-step legend {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 85px;
+    padding: 20px;
+    border-bottom: 3px solid #252525;
+    color: #252525;
+    font-size: 17px;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+
+/* =========================================
+   ALTERNATIVAS
+========================================= */
+
+.option {
+    position: relative;
+    display: flex;
+    align-items: stretch;
+    min-height: 55px;
+    border-bottom: 2px solid #252525;
+    background: white;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.option:last-child {
+    border-bottom: 0;
+}
+
+.option:hover {
+    background: #f4f4f4;
+}
+
+/* Esconde o radio original, mantendo sua funcionalidade */
+.option input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    clip-path: inset(50%);
+}
+
+/* Número da alternativa */
+.option .label {
+    display: flex;
+    align-items: center;
+    width: 65px;
+    min-width: 65px;
+    padding-left: 17px;
+    background: #ffcb05;
+    color: #252525;
+    font-size: 18px;
+    font-weight: bold;
+    clip-path: polygon(0 0, 100% 0, 80% 100%, 0 100%);
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+/* Texto da alternativa */
+.option-text {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    padding: 12px 14px;
+    color: #252525;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+/* Destaque da alternativa selecionada */
+.option input:checked + .label {
+    background: #e63946;
+    color: white;
+}
+
+/* Destaque de navegação pelo teclado */
+.option input:focus-visible + .label {
+    outline: 3px solid #1769aa;
+    outline-offset: -3px;
+}
+
+
+/* =========================================
+   RODAPÉ E BOTÕES
+========================================= */
+
+.card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    min-height: 62px;
+    padding: 13px 18px;
+    background: #252525;
+}
+
+.card-footer a {
+    color: white;
+    font-size: 11px;
+    text-decoration: none;
+}
+
+.card-footer a:hover {
+    color: #ffcb05;
+}
+
+.card-actions {
+    display: flex;
+    gap: 8px;
+    margin-left: auto;
+}
+
+.card-actions button {
+    padding: 10px 14px;
+    border: 0;
+    border-radius: 3px;
+    background: #ffcb05;
+    color: #252525;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.card-actions button:hover {
+    background: #e63946;
+    color: white;
+}
+
+.card-actions button:focus-visible {
+    outline: 3px solid #1769aa;
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 500px) {
+
+    .main-container {
+        padding: 15px 10px;
+    }
+
+    .quiz-card {
+        margin: auto 0;
+    }
+
+    .card-header {
+        padding: 14px;
+    }
+
+    .card-header h1 {
+        font-size: 16px;
+    }
+
+    .participant-fields {
+        padding: 13px 14px 10px;
+    }
+
+    .question-step legend {
+        min-height: 75px;
+        padding: 16px;
+        font-size: 16px;
+    }
+
+    .option {
+        min-height: 52px;
+    }
+
+    .option .label {
+        width: 58px;
+        min-width: 58px;
+        padding-left: 14px;
+    }
+
+    .option-text {
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .card-footer {
+        padding: 12px;
+    }
+
+    .card-actions {
+        gap: 5px;
+    }
+
+    .card-actions button {
+        padding: 9px 10px;
+        font-size: 11px;
+    }
+}
+
+
+/* =========================================
+   ACESSIBILIDADE
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}

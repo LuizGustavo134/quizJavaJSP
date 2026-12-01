@@ -1,48 +1,50 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package DAO;
-import java.sql.*;
-import javax.swing.JOptionPane;
+
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+import java.sql.SQLException;
 import util.ConectaBD;
-/**
- *
- * @author alunocmc
- */
+
 public class EditarDAO {
-    
-    public EditarDAO(){
-        
-    }
-    
-    Connection conexao;
-    PreparedStatement sql;
-    
-    public void Editar(String nm,String mail, int r1, int r2, int r3, int r4){
-        
-        try{
-            conexao=ConectaBD.conectar();
-            sql=conexao.prepareStatement("update pesquisa set email=?,R1=?,R2=?,R3=?,R4=? where nome=?");
-            sql.setString(1, mail);
-            sql.setInt(2, r1);
-            sql.setInt(3, r2);
-            sql.setInt(4, r3);
-            sql.setInt(5, r4);
-            sql.setString(6, nm);
-            int verifica=sql.executeUpdate();
-            if (verifica>0){
-                JOptionPane.showMessageDialog(null,"Alteração Efetuada !!!");
+
+    public boolean EditarNome(int idUsuario, String nome)
+            throws ClassNotFoundException, SQLException {
+        String consultarUsuario = "SELECT id FROM usuario WHERE id = ? FOR UPDATE";
+        String atualizarNome = "UPDATE usuario SET nome = ? WHERE id = ?";
+
+        try (Connection conexao = ConectaBD.conectar()) {
+            conexao.setAutoCommit(false);
+
+            try {
+                try (PreparedStatement consulta =
+                        conexao.prepareStatement(consultarUsuario)) {
+                    consulta.setInt(1, idUsuario);
+                    try (ResultSet resultado = consulta.executeQuery()) {
+                        if (!resultado.next()) {
+                            conexao.rollback();
+                            return false;
+                        }
+                    }
+                }
+
+                try (PreparedStatement atualizacao =
+                        conexao.prepareStatement(atualizarNome)) {
+                    atualizacao.setString(1, nome);
+                    atualizacao.setInt(2, idUsuario);
+                    atualizacao.executeUpdate();
+                }
+
+                conexao.commit();
+                return true;
+            } catch (SQLException e) {
+                try {
+                    conexao.rollback();
+                } catch (SQLException erroRollback) {
+                    e.addSuppressed(erroRollback);
+                }
+                throw e;
             }
-            else{
-               JOptionPane.showMessageDialog(null,"Registro não encontrado !!!"); 
-            }
-            
-        }
-        catch(Exception e){
-            JOptionPane.showMessageDialog(null,"erro: "+e);
         }
     }
-    
-    
 }

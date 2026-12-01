@@ -1,63 +1,285 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <meta name="description" content="Um pequeno guia sobre o mundo Pokémon e seus personagens.">
-    <title>Pokémon - um mundo de aventuras</title>
-    <link rel="stylesheet" href="Style/form.css">
+
+    <title>Pokémon - Um mundo de aventuras</title>
+
+    <link rel="stylesheet" href="Style/index.css">
 </head>
-<body>
-    <header class="topo">
-        <h1>Pokémon: um mundo de aventuras</h1>
+
+<body class="blog-page">
+
+    <!-- CABEÇALHO -->
+    <header class="site-header">
+
+        <a href="index.html" class="brand">
+            <span class="brand-mark">P</span>
+            <span>Pokémon <span>World</span></span>
+        </a>
+
+        <nav class="site-nav">
+            <a href="#sobre">Sobre</a>
+            <a href="#personagens">Pokémon</a>
+            <a href="form.html" class="nav-quiz">Fazer Quiz</a>
+        </nav>
+
     </header>
 
+
     <main>
-        <section class="apresentacao" id="sobre">
+
+        <!-- APRESENTAÇÃO PRINCIPAL -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">EXPLORE O UNIVERSO POKÉMON</p>
+
+                <h1>
+                    Um mundo de <span>aventuras!</span>
+                </h1>
+
+                <p class="hero-description">
+                    Conheça criaturas incríveis, descubra diferentes regiões
+                    e prepare-se para se tornar um grande treinador Pokémon.
+                </p>
+
+                <a class="button button-primary" href="form.html">
+                    Começar o Quiz
+                </a>
+
+            </div>
+
+
+            <div class="hero-art">
+
+                <div class="hero-orbit"></div>
+                <div class="hero-orbit orbit-two"></div>
+
+                <span class="hero-spark spark-one">✦</span>
+                <span class="hero-spark spark-two">✧</span>
+
+                <img
+                    src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"
+                    alt="Pikachu, um Pokémon do tipo elétrico">
+
+                <div class="hero-caption">
+                    <span class="status-dot"></span>
+                    Prepare-se para a aventura!
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SOBRE O UNIVERSO POKÉMON -->
+        <section class="content-section intro-section" id="sobre">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">DESCUBRA MAIS</p>
+
+                <h2>
+                    Bem-vindo, <span>treinador!</span>
+                </h2>
+
+            </div>
+
+
+            <div class="intro-copy">
+
+                <p>
+                    Pokémon é uma série de jogos, desenhos e filmes sobre
+                    criaturas que vivem ao lado das pessoas.
+                </p>
+
+                <p>
+                    Os treinadores viajam por diferentes regiões, conhecem
+                    novos Pokémon e participam de batalhas.
+                </p>
+
+                <p>
+                    Cada Pokémon possui habilidades e tipos diferentes.
+                    Alguns são encontrados em florestas, outros vivem
+                    perto da água ou em lugares quentes.
+                </p>
+
+                <p>
+                    O quanto você sabe sobre eles? Experimente nosso quiz!
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PERSONAGENS -->
+        <section class="content-section highlights" id="personagens">
+
+            <div class="highlights-heading">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">CONHEÇA ALGUNS DELES</p>
+
+                    <h2>Pokémon conhecidos</h2>
+
+                </div>
+
+                <span class="section-count">01 — 03</span>
+
+            </div>
+
+
+            <div class="feature-grid">
+
+
+                <!-- BULBASAUR -->
+                <article class="feature-card feature-card-green">
+
+                    <div class="feature-image">
+
+                        <img
+                            src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png"
+                            alt="Bulbasaur">
+
+                        <span class="type-tag">PLANTA / VENENO</span>
+
+                    </div>
+
+
+                    <div class="feature-copy">
+
+                        <p class="card-kicker">Nº 001</p>
+
+                        <h3>Bulbasaur</h3>
+
+                        <p>
+                            É do tipo Planta e Veneno. A semente em suas
+                            costas cresce com ele.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- EEVEE -->
+                <article class="feature-card feature-card-yellow">
+
+                    <div class="feature-image">
+
+                        <img
+                            src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png"
+                            alt="Eevee">
+
+                        <span class="type-tag">NORMAL</span>
+
+                    </div>
+
+
+                    <div class="feature-copy">
+
+                        <p class="card-kicker">Nº 133</p>
+
+                        <h3>Eevee</h3>
+
+                        <p>
+                            Pode evoluir para diferentes formas, como
+                            Vaporeon, Jolteon e Flareon.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CHARIZARD -->
+                <article class="feature-card feature-card-pink">
+
+                    <div class="feature-image">
+
+                        <img
+                            src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png"
+                            alt="Charizard">
+
+                        <span class="type-tag">FOGO / VOADOR</span>
+
+                    </div>
+
+
+                    <div class="feature-copy">
+
+                        <p class="card-kicker">Nº 006</p>
+
+                        <h3>Charizard</h3>
+
+                        <p>
+                            É um Pokémon dos tipos Fogo e Voador,
+                            conhecido por voar e soltar chamas.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- CHAMADA PARA O QUIZ -->
+        <section class="quiz-banner">
+
             <div>
-                <h2>Bem-vindo, treinador!</h2>
-                <p>Pokémon é uma série de jogos, desenhos e filmes sobre criaturas que vivem ao lado das pessoas. Os treinadores viajam por diferentes regiões, conhecem novos Pokémon e participam de batalhas.</p>
-                <p>Cada Pokémon tem habilidades e tipos diferentes. Alguns são encontrados em florestas, outros vivem perto da água ou em lugares quentes.O quanto você sabe sobre eles? Experimente nosso quiz!</p>
-                <a class="botao" href="form.html">Quiz</a>
+
+                <p class="eyebrow">TESTE SEUS CONHECIMENTOS</p>
+
+                <h2>Você conhece o universo Pokémon?</h2>
+
+                <p>
+                    Responda às perguntas e descubra quanto você sabe
+                    sobre essas criaturas.
+                </p>
+
             </div>
-            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"
-                 alt="Pikachu, um Pokémon do tipo elétrico">
+
+
+            <a href="form.html" class="button button-light">
+                Vamos lá!
+            </a>
+
         </section>
 
-        <section class="personagens" id="personagens">
-            <h2>Alguns Pokémon conhecidos</h2>
-            <div class="lista-pokemon">
-                <article>
-                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png"
-                         alt="Bulbasaur">
-                    <h3>Bulbasaur</h3>
-                    <p>É do tipo Planta e Veneno. A semente em suas costas cresce com ele.</p>
-                </article>
-                <article>
-                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png"
-                         alt="Eevee">
-                    <h3>Eevee</h3>
-                    <p>Pode evoluir para diferentes formas, como Vaporeon, Jolteon e Flareon.</p>
-                </article>
-                <article>
-                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png"
-                         alt="Charizard">
-                    <h3>Charizard</h3>
-                    <p>É um Pokémon dos tipos Fogo e Voador, conhecido por voar e soltar chamas.</p>
-                </article>
-            </div>
-        </section>
-
-        <section class="curiosidade">
-            <h2>Você sabia?</h2>
-            <p>A Pokédex original da região de Kanto tinha 151 Pokémon. Será que você consegue acertar todas as perguntas?</p>
-            <a href="form.html">vamos lá!</a>
-        </section>
     </main>
 
-    <footer>
-        <p>Site de estudo sobre Pokémon.</p>
-        <a href="feedback.html">Pesquisa de satisfação</a>
+
+    <!-- RODAPÉ -->
+    <footer class="site-footer">
+
+        <a href="index.html" class="brand footer-brand">
+
+            <span class="brand-mark">P</span>
+
+            <span>Pokémon <span>World</span></span>
+
+        </a>
+
+        <p> blog pokemon</p>
+
+        <a href="feedback.html">
+            Pesquisa de satisfação
+        </a>
+        <a href="relatorio.jsp">Relatórios</a>
     </footer>
+
 </body>
 </html>

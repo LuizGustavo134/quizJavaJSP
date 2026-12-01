@@ -1,8 +1,11 @@
-
 (function () {
-    const form = document.getElementById("quiz-form");
-    const perguntas = Array.from(form.querySelectorAll(".question-step"));
 
+    const form = document.getElementById("quiz-form");
+    const perguntas = Array.from(
+        form.querySelectorAll(".question-step")
+    );
+
+    // Valores das alternativas corretas, na ordem das perguntas.
     const respostasCorretas = ["2", "2", "3", "1", "2", "1", "1", "2"];
 
     const botaoAnterior = document.getElementById("previous-question");
@@ -27,10 +30,16 @@
     let perguntaAtual = 0;
     let quizFinalizado = false;
 
+
+    // Retorna a alternativa selecionada na pergunta atual.
     function obterResposta(indice) {
-        return perguntas[indice].querySelector('input[type="radio"]:checked');
+        return perguntas[indice].querySelector(
+            'input[type="radio"]:checked'
+        );
     }
 
+
+    // Conta quantas respostas estão corretas.
     function contarAcertos() {
         let acertos = 0;
 
@@ -45,6 +54,8 @@
         return acertos;
     }
 
+
+    // Mostra se a resposta escolhida está correta.
     function mostrarFeedback() {
         const resposta = obterResposta(perguntaAtual);
 
@@ -64,6 +75,8 @@
         }
     }
 
+
+    // Exibe o resultado final do quiz.
     function mostrarResultado() {
         quizFinalizado = true;
 
@@ -92,15 +105,21 @@
         });
     }
 
+
+    // Exibe uma pergunta específica.
     function mostrarPergunta(indice) {
         perguntaAtual = indice;
 
         perguntas.forEach(function (pergunta, posicao) {
-            pergunta.classList.toggle("ativa", posicao === perguntaAtual);
+            pergunta.classList.toggle(
+                "ativa",
+                posicao === perguntaAtual
+            );
         });
 
-        numeroPergunta.textContent =
-            String(perguntaAtual + 1).padStart(2, "0");
+        numeroPergunta.textContent = String(
+            perguntaAtual + 1
+        ).padStart(2, "0");
 
         textoProgresso.textContent =
             "Pergunta " + (perguntaAtual + 1) +
@@ -110,51 +129,73 @@
             ((perguntaAtual + 1) / perguntas.length * 100) + "%";
 
         botaoAnterior.hidden = perguntaAtual === 0;
-        botaoProxima.hidden = perguntaAtual === perguntas.length - 1;
+
+        // O botão continua visível na última pergunta.
+        botaoProxima.hidden = false;
+
+        // Altera o texto conforme a posição do usuário.
+        if (perguntaAtual === perguntas.length - 1) {
+            botaoProxima.textContent = "Finalizar";
+        } else {
+            botaoProxima.textContent = "Próxima";
+        }
 
         mostrarFeedback();
     }
 
+
+    // Atualiza o feedback quando o usuário escolhe uma alternativa.
     perguntas.forEach(function (pergunta, indice) {
+
         pergunta.addEventListener("change", function () {
+
             if (quizFinalizado || indice !== perguntaAtual) {
                 return;
             }
 
             mostrarFeedback();
 
-            if (perguntaAtual === perguntas.length - 1) {
-                pergunta.querySelectorAll('input[type="radio"]').forEach(function (opcao) {
-                    opcao.disabled = true;
-                });
-
-                mostrarResultado();
-            }
         });
+
     });
 
+
+    // Botão Próxima / Finalizar.
     botaoProxima.addEventListener("click", function () {
+
         if (!obterResposta(perguntaAtual)) {
-            feedback.textContent = "Selecione uma resposta para continuar.";
+            feedback.textContent =
+                "Selecione uma resposta para continuar.";
+
             feedback.className = "quiz-feedback is-incorrect";
             return;
         }
 
+        // Se estiver na última pergunta, apresenta o resultado.
+        if (perguntaAtual === perguntas.length - 1) {
+            mostrarResultado();
+            return;
+        }
+
         mostrarPergunta(perguntaAtual + 1);
+
     });
 
+
+    // Botão Anterior.
     botaoAnterior.addEventListener("click", function () {
-        mostrarPergunta(perguntaAtual - 1);
+
+        if (perguntaAtual > 0) {
+            mostrarPergunta(perguntaAtual - 1);
+        }
+
     });
 
-    botaoRefazer.addEventListener("click", function () {
-        form.reset();
 
-        perguntas.forEach(function (pergunta) {
-            pergunta.querySelectorAll('input[type="radio"]').forEach(function (opcao) {
-                opcao.disabled = false;
-            });
-        });
+    // Reinicia o quiz.
+    botaoRefazer.addEventListener("click", function () {
+
+        form.reset();
 
         quizFinalizado = false;
 
@@ -173,12 +214,17 @@
         });
 
         mostrarPergunta(0);
+
     });
 
+
+    // Impede o envio padrão do formulário.
     form.addEventListener("submit", function (event) {
         event.preventDefault();
     });
 
+
+    // Inicia o quiz na primeira pergunta.
     mostrarPergunta(0);
 
 }());
